@@ -37,8 +37,7 @@
         "shared-modules/linux-audio/ladspa.json",
         "shared-modules/linux-audio/liblo.json",
         "shared-modules/linux-audio/dssi.json",
-        "shared-modules/linux-audio/lilv.json",
-        "shared-modules/linux-audio/fftw3f.json",
+        "shared-modules/linux-audio/lilv.json"
         "rubberband.json",
         {
             "name": "qtractor",
@@ -56,8 +55,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://downloads.sourceforge.net/qtractor/qtractor-1.7.0.tar.gz",
-                    "sha256": "918cdc77242f9143016c4db71147f63b06b09f71032e00ee4f268d86a7e6da91"
+                    "url": "https://downloads.sourceforge.net/qtractor/qtractor-1.7.1.tar.gz",
+                    "sha256": "f25d6edfda9c5c124cf4586b987babf7a3e2d679b019c752eaaf07344312b62b"
                 },
                 {
                     "type": "file",
