@@ -37,7 +37,8 @@
         "shared-modules/linux-audio/ladspa.json",
         "shared-modules/linux-audio/liblo.json",
         "shared-modules/linux-audio/dssi.json",
-        "shared-modules/linux-audio/lilv.json"
+        "shared-modules/linux-audio/lilv.json",
+        "shared-modules/linux-audio/fftw3f.json",
         "rubberband.json",
         {
             "name": "qtractor",
