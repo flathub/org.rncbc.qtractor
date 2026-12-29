@@ -1,7 +1,7 @@
 {
     "app-id": "org.rncbc.qtractor",
     "runtime": "org.kde.Platform",
-    "runtime-version": "6.11",
+    "runtime-version": "6.12",
     "sdk": "org.kde.Sdk",
     "command": "qtractor",
     "finish-args": [
@@ -56,8 +56,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://downloads.sourceforge.net/qtractor/qtractor-1.7.1.tar.gz",
-                    "sha256": "f25d6edfda9c5c124cf4586b987babf7a3e2d679b019c752eaaf07344312b62b"
+                    "url": "https://downloads.sourceforge.net/qtractor/qtractor-1.7.2.tar.gz",
+                    "sha256": "7bb4c80acf3de235689177af5b24368304bc3a0528e35d8207468a3ee257fb3b"
                 },
                 {
                     "type": "file",
